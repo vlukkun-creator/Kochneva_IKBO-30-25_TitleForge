@@ -1,0 +1,28 @@
+# Python и виртуальные окружения
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+# PyCharm и системные файлы
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+# Локальные настройки и секреты
+.env
+.env.*
+# Медиа, рабочие проекты и продукты экспорта
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.tmp
+projects/
+exports/
+media/
+build/
+dist/
